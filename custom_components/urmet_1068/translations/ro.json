@@ -1,0 +1,38 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Dispozitivul a fost configurat deja"
+    },
+    "error": {
+      "invalid_account_format": "Contul nu este o valoare hexazecimală, re rugăm să utilizezi doar 0-9 și A-F.",
+      "invalid_account_length": "Contul nu are lungimea potrivită, trebuie să fie între 3 și 16 caractere.",
+      "invalid_key_format": "Cheia nu este o valoare hexazecimală, te rugăm să utilizezi doar 0-9 și A-F.",
+      "invalid_key_length": "Cheia nu are lungimea potrivită, trebuie să fie de 16, 24 sau 32 de caractere hex.",
+      "invalid_ping": "Intervalul de ping trebuie să fie între 1 și 1440 de minute.",
+      "invalid_zones": "Trebuie să existe cel puțin o zonă.",
+      "unknown": "Eroare neașteptată"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "account": "ID cont",
+          "additional_account": "Conturi adiționale",
+          "port": "Port",
+          "protocol": "Protocol",
+          "zones": "Numărul de zone pentru cont"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "Ignorarea verificării marcajului temporal al evenimentelor SIA",
+          "zones": "Numărul de zone pentru cont"
+        },
+        "description": "Configurează opțiunile pentru contul: {account}"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "domain": "urmet_1068",
+  "name": "Urmet 1068 SIA",
+  "codeowners": [
+    "@adriferracuti"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/adriferracuti/urmet-1068-home-assistant",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "loggers": [
+    "pysiaalarm"
+  ],
+  "requirements": [
+    "pysiaalarm==3.2.2"
+  ]
+}

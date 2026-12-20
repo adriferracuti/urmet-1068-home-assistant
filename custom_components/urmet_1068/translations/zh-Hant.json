@@ -1,0 +1,52 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "裝置已經設定完成"
+    },
+    "error": {
+      "invalid_account_format": "帳號為十六進位數值、請使用 0-9 及 A-F。",
+      "invalid_account_length": "帳號長度不正確、必須介於 3 至 16 個字元之間。",
+      "invalid_key_format": "金鑰為十六進位數值、請使用 0-9 及 A-F。",
+      "invalid_key_length": "帳號長度不正確、必須為 16、24 或 32 個十六進位字元。",
+      "invalid_ping": "Ping 間距必須為 1 至 1440 分鐘之間。",
+      "invalid_zones": "至少必須有一個分區。",
+      "unknown": "未預期錯誤"
+    },
+    "step": {
+      "add_account": {
+        "data": {
+          "account": "帳號 ID",
+          "additional_account": "附加帳號",
+          "encryption_key": "加密金鑰",
+          "ping_interval": "Pin 間距（分鐘）",
+          "zones": "帳號分區數目"
+        },
+        "title": "於目前通訊埠新增另一組帳號"
+      },
+      "user": {
+        "data": {
+          "account": "帳號 ID",
+          "additional_account": "附加帳號",
+          "encryption_key": "加密金鑰",
+          "ping_interval": "Pin 間距（分鐘）",
+          "port": "通訊埠",
+          "protocol": "通訊協定",
+          "zones": "帳號分區數目"
+        },
+        "title": "新增 SIA 警報系統連線"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "忽略 SIA 事件時間戳檢查",
+          "zones": "帳號分區數目"
+        },
+        "description": "設定帳號選項：{account}",
+        "title": "SIA 設定選項"
+      }
+    }
+  }
+}

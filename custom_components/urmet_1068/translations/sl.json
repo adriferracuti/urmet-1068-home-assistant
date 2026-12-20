@@ -1,0 +1,17 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Naprava je že konfigurirana"
+    },
+    "error": {
+      "unknown": "Nepričakovana napaka"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "port": "Vrata"
+        }
+      }
+    }
+  }
+}

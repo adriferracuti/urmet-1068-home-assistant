@@ -1,0 +1,52 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Prietaisas jau sukonfigūruotas"
+    },
+    "error": {
+      "invalid_account_format": "Sąskaita nėra šešioliktainė vertė, naudokite tik 0–9 ir AF.",
+      "invalid_account_length": "Paskyra netinkamo ilgio, ji turi būti nuo 3 iki 16 simbolių.",
+      "invalid_key_format": "Raktas nėra šešioliktainė vertė, naudokite tik 0–9 ir AF.",
+      "invalid_key_length": "Raktas netinkamo ilgio, jį turi sudaryti 16, 24 arba 32 šešioliktainiai simboliai.",
+      "invalid_ping": "Ping intervalas turi būti nuo 1 iki 1440 minučių.",
+      "invalid_zones": "Turi būti bent 1 zona.",
+      "unknown": "Netikėta klaida"
+    },
+    "step": {
+      "add_account": {
+        "data": {
+          "account": "Paskyros ID",
+          "additional_account": "Papildomos sąskaitos",
+          "encryption_key": "Šifravimo raktas",
+          "ping_interval": "Ping intervalas (min)",
+          "zones": "Sąskaitos zonų skaičius"
+        },
+        "title": "Pridėti kitą paskyrą prie dabartinio prievado"
+      },
+      "user": {
+        "data": {
+          "account": "Paskyros ID",
+          "additional_account": "Papildomos sąskaitos",
+          "encryption_key": "Šifravimo raktas",
+          "ping_interval": "Ping intervalas (min)",
+          "port": "Prievadas",
+          "protocol": "Protokolas",
+          "zones": "Sąskaitos zonų skaičius"
+        },
+        "title": "Sukurkite ryšį SIA pagrindu veikiančioms signalizacijos sistemoms"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "Nepaisykite SIA įvykių laiko žymos tikrinimo",
+          "zones": "Sąskaitos zonų skaičius"
+        },
+        "description": "Nustatykite paskyros parinktis: {account}",
+        "title": "SIA sąrankos parinktys"
+      }
+    }
+  }
+}

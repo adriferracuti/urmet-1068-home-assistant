@@ -1,0 +1,52 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "기기가 이미 구성되었습니다"
+    },
+    "error": {
+      "invalid_account_format": "계정이 16진수 값이 아닙니다. 0-9 및 A-F만 사용하세요.",
+      "invalid_account_length": "계정의 길이가 적절치 않습니다. 3~16자 사이여야 합니다.",
+      "invalid_key_format": "키값이 16진수 값이 아닙니다. 0-9 및 A-F만 사용하세요.",
+      "invalid_key_length": "키값의 길이가 적절치 않습니다. 16, 24 또는 32개의 16진수문자여야 됩니다.",
+      "invalid_ping": "핑 간격은 1분에서 1440분 사이여야 합니다.",
+      "invalid_zones": "최소한 1개의 영역이 있어야 합니다.",
+      "unknown": "예상치 못한 오류가 발생했습니다"
+    },
+    "step": {
+      "add_account": {
+        "data": {
+          "account": "계정 ID",
+          "additional_account": "추가 계정",
+          "encryption_key": "암호화 키",
+          "ping_interval": "핑 간격 (분)",
+          "zones": "계정의 영역 수"
+        },
+        "title": "현재 포트에 다른 계정 추가"
+      },
+      "user": {
+        "data": {
+          "account": "계정 ID",
+          "additional_account": "추가 계정",
+          "encryption_key": "암호화 키",
+          "ping_interval": "핑 간격 (분)",
+          "port": "포트",
+          "protocol": "프로토콜",
+          "zones": "계정의 영역 수"
+        },
+        "title": "SIA 기반 경보 시스템에 대한 연결을 생성합니다."
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "SIA 이벤트의 타임스탬프 확인 무시하기",
+          "zones": "계정의 영역 수"
+        },
+        "description": "계정에 대한 옵션 설정: {account}",
+        "title": "SIA 설정 옵션."
+      }
+    }
+  }
+}

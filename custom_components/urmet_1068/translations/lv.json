@@ -1,0 +1,26 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Ierīce jau ir konfigurēta"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "port": "Ports",
+          "protocol": "Protokols",
+          "zones": "Konta zonu skaits"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "Ignorēt SIA notikumu laika zīmogu pārbaudi",
+          "zones": "Konta zonu skaits"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Uređaj je već podešen"
+    },
+    "error": {
+      "invalid_account_format": "Nalog nije heksadecimalna vrednost, koristite samo cifre 0–9 i slova A–F.",
+      "invalid_account_length": "Nalog nije odgovarajuće dužine, mora imati između 3 i 16 karaktera.",
+      "invalid_key_format": "Ključ nije heksadecimalna vrednost, koristite samo cifre 0–9 i slova A–F.",
+      "invalid_key_length": "Ključ nije odgovarajuće dužine, mora imati 16, 24 ili 32 heksadecimalna karaktera.",
+      "invalid_ping": "Interval pinga mora biti između 1 i 1440 minuta.",
+      "invalid_zones": "Mora postojati najmanje 1 zona.",
+      "unknown": "Neočekivana greška"
+    },
+    "step": {
+      "add_account": {
+        "data": {
+          "account": "ID naloga",
+          "additional_account": "Dodatni nalozi",
+          "encryption_key": "Ključ za šifrovanje",
+          "ping_interval": "Interval pinga (min)",
+          "zones": "Broj zona za nalog"
+        },
+        "title": "Dodavanje još jednog naloga na trenutni port"
+      },
+      "user": {
+        "data": {
+          "account": "ID naloga",
+          "additional_account": "Dodatni nalozi",
+          "encryption_key": "Ključ za šifrovanje",
+          "ping_interval": "Interval pinga (min)",
+          "port": "Port",
+          "protocol": "Protokol",
+          "zones": "Broj zona za nalog"
+        },
+        "title": "Kreiranje veze za SIA alarmne sisteme"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "Zanemari proveru vremenske oznake SIA poruka",
+          "zones": "Broj zona za nalog"
+        },
+        "description": "Postavi opcije za nalog: {account}",
+        "title": "Opcije za podešavanje SIA protokola"
+      }
+    }
+  }
+}

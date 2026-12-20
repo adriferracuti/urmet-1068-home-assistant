@@ -1,0 +1,52 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Zariadenie už je nakonfigurované"
+    },
+    "error": {
+      "invalid_account_format": "Účet nie je hexadecimálna hodnota, používajte len 0-9 a A-F.",
+      "invalid_account_length": "Účet nemá správnu dĺžku, musí mať od 3 do 16 znakov.",
+      "invalid_key_format": "Kľúč nie je hexadecimálna hodnota, používajte len 0-9 a A-F.",
+      "invalid_key_length": "Kľúč nemá správnu dĺžku, musí mať 16, 24 alebo 32 hexadecimálnych znakov.",
+      "invalid_ping": "Interval pingu musí byť medzi 1 a 1440 minútami.",
+      "invalid_zones": "Musí existovať aspoň 1 zóna.",
+      "unknown": "Neočakávaná chyba"
+    },
+    "step": {
+      "add_account": {
+        "data": {
+          "account": "ID účtu",
+          "additional_account": "Ďalšie účty",
+          "encryption_key": "Šifrovací kľúč",
+          "ping_interval": "Interval pingu (min)",
+          "zones": "Počet zón pre účet"
+        },
+        "title": "Pridať ďalší účet k aktuálnemu portu"
+      },
+      "user": {
+        "data": {
+          "account": "ID účtu",
+          "additional_account": "Ďalšie účty",
+          "encryption_key": "Šifrovací kľúč",
+          "ping_interval": "Interval pingu (min)",
+          "port": "Port",
+          "protocol": "Protokol",
+          "zones": "Počet zón pre účet"
+        },
+        "title": "Vytvorenie pripojenia pre poplašné systémy založené na SIA"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "Ignorovanie kontroly časovej značky udalostí SIA",
+          "zones": "Počet zón pre účet"
+        },
+        "description": "Nastavte možnosti pre účet: {account}",
+        "title": "Možnosti nastavenia SIA"
+      }
+    }
+  }
+}

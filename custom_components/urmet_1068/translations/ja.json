@@ -1,0 +1,52 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "デバイスはすでに設定されています"
+    },
+    "error": {
+      "invalid_account_format": "アカウントが、16進数ではありません。0〜9とA～Fのみを使用してください。",
+      "invalid_account_length": "アカウントには、3～16文字が必要なので適切な長さではありません。",
+      "invalid_key_format": "キーが、16進数ではありません。0〜9とA～Fのみを使用してください。",
+      "invalid_key_length": "キーの長さが適切ではありません。16、24、または32の16進数である必要があります。",
+      "invalid_ping": "ping間隔は1〜1440分である必要があります。",
+      "invalid_zones": "少なくとも1つのゾーンが必要です。",
+      "unknown": "予期しないエラー"
+    },
+    "step": {
+      "add_account": {
+        "data": {
+          "account": "アカウントID",
+          "additional_account": "追加のアカウント",
+          "encryption_key": "暗号化キー",
+          "ping_interval": "Ping間隔（分）",
+          "zones": "アカウントのゾーン数"
+        },
+        "title": "現在のポートに別のアカウントを追加します。"
+      },
+      "user": {
+        "data": {
+          "account": "アカウントID",
+          "additional_account": "追加のアカウント",
+          "encryption_key": "暗号化キー",
+          "ping_interval": "Ping間隔（分）",
+          "port": "ポート",
+          "protocol": "プロトコル",
+          "zones": "アカウントのゾーン数"
+        },
+        "title": "SIAベースの警報システムとの接続を作成する"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "SIAイベントのタイムスタンプ チェックを無視する",
+          "zones": "アカウントのゾーン数"
+        },
+        "description": "アカウントのオプションを設定: {account}",
+        "title": "SIA設定のオプション"
+      }
+    }
+  }
+}

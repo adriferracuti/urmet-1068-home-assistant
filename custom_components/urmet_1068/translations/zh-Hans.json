@@ -1,0 +1,52 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "设备已配置"
+    },
+    "error": {
+      "invalid_account_format": "此账户不是十六进制值，请仅使用 0-9 和 A-F 。",
+      "invalid_account_length": "此账户的长度不正确，必须在 3 到 16 个字符之间。",
+      "invalid_key_format": "密钥不是十六进制值，请仅使用 0-9 和 AF。",
+      "invalid_key_length": "密钥的长度不正确，必须是 16、24 或 32 个十六进制字符。",
+      "invalid_ping": "Ping 间隔需要介于 1 到 1440 分钟之间。",
+      "invalid_zones": "至少需要有 1 个区域。",
+      "unknown": "意外错误"
+    },
+    "step": {
+      "add_account": {
+        "data": {
+          "account": "账号",
+          "additional_account": "额外账户",
+          "encryption_key": "加密密钥",
+          "ping_interval": "Ping 间隔（分钟）",
+          "zones": "账户的区域数量"
+        },
+        "title": "在当前端口上添加另一个账户"
+      },
+      "user": {
+        "data": {
+          "account": "账号",
+          "additional_account": "额外账户",
+          "encryption_key": "加密密钥",
+          "ping_interval": "Ping 间隔（分钟）",
+          "port": "端口",
+          "protocol": "协议",
+          "zones": "账户的区域数量"
+        },
+        "title": "为基于 SIA 的警报系统创建连接。"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "忽略 SIA 事件的时间戳检查",
+          "zones": "账户的区域数量"
+        },
+        "description": "设置账户的选项：{account}",
+        "title": "SIA 设置选项。"
+      }
+    }
+  }
+}

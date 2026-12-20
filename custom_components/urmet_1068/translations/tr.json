@@ -1,0 +1,42 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Cihaz zaten yapılandırılmış"
+    },
+    "error": {
+      "invalid_account_format": "Hesap onaltılık bir değer değil, lütfen sadece 0-9 ve AF kullanın.",
+      "invalid_account_length": "Hesap doğru uzunlukta değil, 3 ile 16 karakter arasında olması gerekiyor.",
+      "invalid_key_format": "Anahtar onaltılık bir değer değildir, lütfen yalnızca 0-9 ve AF kullanın.",
+      "invalid_key_length": "Anahtar doğru uzunlukta değil, 16, 24 veya 32 onaltılık karakterden oluşmalıdır.",
+      "invalid_ping": "Ping aralığı 1 ile 1440 dakika arasında olmalıdır.",
+      "invalid_zones": "En az 1 bölge olması gerekir.",
+      "unknown": "Beklenmeyen hata"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "account": "Hesap Kimliği",
+          "additional_account": "Ek hesaplar",
+          "encryption_key": "Şifreleme anahtarı",
+          "ping_interval": "Ping aralığı (dk)",
+          "port": "Bağlantı Noktası",
+          "protocol": "Protokol",
+          "zones": "Hesabın bölge sayısı"
+        },
+        "title": "SIA tabanlı alarm sistemleri için bağlantı oluşturun"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "SIA olaylarının zaman damgası kontrolünü yoksay",
+          "zones": "Hesabın bölge sayısı"
+        },
+        "description": "Hesap için seçenekleri ayarlayın: {account}",
+        "title": "SIA kurulumu için seçenekler"
+      }
+    }
+  }
+}

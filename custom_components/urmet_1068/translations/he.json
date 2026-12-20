@@ -1,0 +1,33 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "תצורת ההתקן כבר נקבעה"
+    },
+    "error": {
+      "unknown": "שגיאה בלתי צפויה"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "account": "מזהה חשבון",
+          "additional_account": "חשבונות נוספים",
+          "encryption_key": "מפתח הצפנה",
+          "ping_interval": "מרווח זמן לפינג (מינימום)",
+          "port": "פורט",
+          "protocol": "פרוטוקול",
+          "zones": "מספר האזורים לחשבון"
+        },
+        "title": "יצירת חיבור למערכות אזעקה מבוססות SIA"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "zones": "מספר האזורים לחשבון"
+        }
+      }
+    }
+  }
+}

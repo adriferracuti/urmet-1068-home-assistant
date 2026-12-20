@@ -1,0 +1,40 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Устройството вече е конфигурирано"
+    },
+    "error": {
+      "invalid_zones": "Необходимо е да има поне 1 зона.",
+      "unknown": "Неочаквана грешка"
+    },
+    "step": {
+      "add_account": {
+        "data": {
+          "account": "ID на акаунта",
+          "additional_account": "Допълнителни акаунти",
+          "zones": "Брой зони за акаунта"
+        },
+        "title": "Добавяне на друг акаунт към текущия порт"
+      },
+      "user": {
+        "data": {
+          "account": "ID на акаунта",
+          "additional_account": "Допълнителни акаунти",
+          "port": "Порт",
+          "protocol": "Протокол",
+          "zones": "Брой зони за акаунта"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "zones": "Брой зони за акаунта"
+        },
+        "description": "Задаване на опциите за акаунта: {account}"
+      }
+    }
+  }
+}

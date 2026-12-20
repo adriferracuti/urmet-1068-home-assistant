@@ -1,0 +1,17 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Уређај је већ подешен"
+    },
+    "error": {
+      "unknown": "Неочекивана грешка"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "port": "Порт"
+        }
+      }
+    }
+  }
+}

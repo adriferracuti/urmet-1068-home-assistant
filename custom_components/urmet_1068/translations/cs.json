@@ -1,0 +1,52 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Zařízení je již nastaveno"
+    },
+    "error": {
+      "invalid_account_format": "Účet není hexadecimální hodnota, používejte jen 0-9 a A-F.",
+      "invalid_account_length": "Účet nemá správnou délku, musí mít 3 až 16 znaků.",
+      "invalid_key_format": "Klíč není hexadecimální hodnota, používejte jen 0-9 a A-F.",
+      "invalid_key_length": "Klíč nemá správnou délku, musí mít 16, 24 nebo 32 hexadecimálních znaků.",
+      "invalid_ping": "Interval pingu musí být mezi 1 a 1440 minutami.",
+      "invalid_zones": "Musí existovat alespoň 1 zóna.",
+      "unknown": "Neočekávaná chyba"
+    },
+    "step": {
+      "add_account": {
+        "data": {
+          "account": "ID účtu",
+          "additional_account": "Další účty",
+          "encryption_key": "Šifrovací klíč",
+          "ping_interval": "Interval ping (min.)",
+          "zones": "Počet zón pro účet"
+        },
+        "title": "Přidat další účet k aktuálnímu portu"
+      },
+      "user": {
+        "data": {
+          "account": "ID účtu",
+          "additional_account": "Další účty",
+          "encryption_key": "Šifrovací klíč",
+          "ping_interval": "Interval ping (min.)",
+          "port": "Port",
+          "protocol": "Protokol",
+          "zones": "Počet zón pro účet"
+        },
+        "title": "Vytvořit připojení pro alarmy založené na SIA"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "options": {
+        "data": {
+          "ignore_timestamps": "Ignorovat kontrolu časového razítka událostí SIA",
+          "zones": "Počet zón pro účet"
+        },
+        "description": "Nastaví volby pro účet: {account}",
+        "title": "Volby pro nastavení SIA"
+      }
+    }
+  }
+}
